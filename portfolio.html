@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Chen - Engineering Student Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+    <!-- Animated background -->
+    <div class="bg-animation" id="bgAnimation"></div>
+
+    <!-- Theme toggle -->
+    <div class="theme-toggle" id="themeToggle">
+        <i class="fas fa-moon"></i>
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="nav-logo">KM</div>
+            <ul>
+                <li><a href="#home" onclick="scrollToSection('home')">Home</a></li>
+                <li><a href="#about" onclick="scrollToSection('about')">About</a></li>
+                 <li><a href="#education" onclick="scrollToSection('education')">Eduation</a></li>
+                <li><a href="#projects" onclick="scrollToSection('projects')">Projects</a></li>
+                <li><a href="#certifications" onclick="scrollToSection('certification')">Certification</a></li>
+                <li><a href="#contact" onclick="scrollToSection('contact')">Contact</a></li>
+            </ul>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-avatar">
+                    <div class="avatar-image">KM</div>
+                    <div class="status-indicator"></div>
+                </div>
+                <h1>Kaushal Magar</h1>
+                <div class="typewriter">
+                    <p class="tagline">Mechanical Engineering Student</p>
+                </div>
+                <p class="hero-description">Passionate about Automobile, Mechanical core, Mechanical designing, Web Development</p>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn btn-primary" onclick="scrollToSection('projects')">
+                        <span>View My Work</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary" onclick="scrollToSection('contact')">
+                        <span>Get In Touch</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </a>
+                </div>
+                <div class="social-links">
+                      <a href="https://github.com/Kaushal45181917"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/kaushal-magar-1588a8318"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://www.instagram.com/Kaushalmagar1011"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Me</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="section-content">
+                <div class="about-grid">
+                    <div class="about-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <div class="floating-elements">
+                            <div class="floating-element element-1"><i class="fab fa-js"></i></div>
+                            <div class="floating-element element-2"><i class="fab fa-python"></i></div>
+                            <div class="floating-element element-3"><i class="fab fa-react"></i></div>
+                        </div>
+                    </div>
+                    <div class="about-text">
+                        <p class="intro">
+                            Of course. Here is a short intro and detail for a mechanical engineering student with those dual passions.As a mechanical engineering student, your core passion lies in the tangible world of design—transforming abstract concepts into precise, functional 3D models and simulations. 
+                            You thrive on the principles of physics, material science, and mechanics, meticulously crafting components and systems where every dimension, tolerance, and stress analysis matters. 
+                            This foundation gives you a unique, hands-on understanding of how things work, from complex machinery to elegant consumer products, fueling your drive to create and innovate in the physical realm.
+                            Parallel to this, you have cultivated a strong aptitude for web development, mastering the logical architecture of code much like you would a mechanical system. 
+                            You appreciate the clean structure of HTML, the precise styling of CSS, and the dynamic problem-solving capabilities of JavaScript. 
+                            This dual expertise allows you to bridge two worlds: applying an engineer's rigorous analytical mindset to build efficient, user-friendly digital interfaces, while your coding skills empower you to develop tools, automate design tasks, or create compelling visualizations for engineering projects.
+                        </p>
+                        </p>
+                        <div class="experience-stats">
+                            <div class="stat">
+                                <div class="stat-number" data-count="20">0</div>
+                                <div class="stat-label">Projects Completed</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-number" data-count="0">0</div>
+                                <div class="stat-label">Open Source Contributions</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-number" data-count="0">0</div>
+                                <div class="stat-label">Years Experience</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3><i class="fas fa-rocket"></i> Programming Languages</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">
+                                <span>Python</span>
+                                <div class="skill-level"><span style="width: 90%"></span></div>
+                            </span>
+                            <span class="skill-tag">
+                                <span>JavaScript</span>
+                                <div class="skill-level"><span style="width: 85%"></span></div>
+                            </span>
+                            <span class="skill-tag">
+                                <span>Java</span>
+                                <div class="skill-level"><span style="width: 80%"></span></div>
+                            </span>
+                            <span class="skill-tag">
+                                <span>C++</span>
+                                <div class="skill-level"><span style="width: 75%"></span></div>
+                            </span>
+                            <span class="skill-tag">
+                                <span>C</span>
+                                <div class="skill-level"><span style="width: 70%"></span></div>
+                            </span>
+                            <span class="skill-tag">
+                                <span>HTML/CSS</span>
+                                <div class="skill-level"><span style="width: 70%"></span></div>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3><i class="fas fa-globe"></i> Web Technologies</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">
+                                <span>React+Vite</span>
+                                <div class="skill-level"><span style="width: 85%"></span></div>
+                            </span>
+                            <span class="skill-tag">
+                                <span>Node.js</span>
+                                <div class="skill-level"><span style="width: 80%"></span></div>
+                            </span>
+                            <span class="skill-tag">
+                                <span>Express</span>
+                                <div class="skill-level"><span style="width: 75%"></span></div>
+                            </span>
+                            <span class="skill-tag">
+                                <span>MYSQL</span>
+                                <div class="skill-level"><span style="width: 70%"></span></div>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3><i class="fas fa-robot"></i>Non Technical SKills</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">
+                                <span>Written Communication, Verbal Communication,Good Presentation Skills</span>
+                                <div class="skill-level"><span style="width: 75%"></span></div>
+                            </span>
+                            <span class="skill-tag">
+                                <span>Good in Networking,Teamwork</span>
+                                <div class="skill-level"><span style="width: 70%"></span></div>
+                            </span>
+                            <span class="skill-tag">
+                                <span>Critical Thinking,Strategic Thinking</span>
+                                <div class="skill-level"><span style="width: 65%"></span></div>
+                            </span>
+                            <span class="skill-tag">
+                                <span>Good in Project Management</span>
+                                <div class="skill-level"><span style="width: 80%"></span></div>
+                            </span>
+                            <span class="skill-tag">
+                                <span>Time Management,Proactive,Adaptability</span>
+                                <div class="skill-level"><span style="width: 70%"></span></div>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3><i class="fas fa-tools"></i>Mechanical Core</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">
+                                <span>AutoCad</span>
+                                <div class="skill-level"><span style="width: 90%"></span></div>
+                            </span>
+                            <span class="skill-tag">
+                                <span>Fusion 360</span>
+                                <div class="skill-level"><span style="width: 70%"></span></div>
+                            </span>
+                            <span class="skill-tag">
+                                <span>Ansys</span>
+                                <div class="skill-level"><span style="width: 65%"></span></div>
+                            </span>
+                            <span class="skill-tag">
+                                <span>8085 Microprocessor Assembly Language</span>
+                                <div class="skill-level"><span style="width: 80%"></span></div>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Education Section -->
+<section id="education" class="section">
+    <div class="container">
+        <div class="section-header">
+            <h2>Education</h2>
+            <div class="section-divider"></div>
+            <p class="section-subtitle">My Academic Journey</p>
+        </div>
+        <div class="section-content">
+            <div class="education-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">2021-2022</div>
+                    <div class="timeline-content">
+                        <h3>SSC (Maharashtra Board)</h3>
+                        <p class="institution">Shri Sayajinath Maharaj English Medium School, Wadmukhwadi , Pune</p>
+                        <p class="grade">Percentage: 85.00%</p>
+                        <p class="description">Completed 10th Grade.</p>
+                        <div class="achievements">
+                            <h4>Certificate:</h4>
+                            <ul>
+                                <li><a href="./docs/Result/10thresult.pdf">View Certificate</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2023-2024</div>
+                    <div class="timeline-content">
+                        <h3>HSC (Maharashtra Board)</h3>
+                        <p class="institution">Bharat Junior College, Shivajinagar ,Pune</p>
+                        <p class="Percentage">Percentage:84.50%</p>
+                        <p class="description">Completed with 12th Grade.</p>
+                        <div class="achievements">
+                            <h4>Certificate:</h4>
+                            <ul>
+                                <li><a href="./docs/Result/12thresult (1).pdf">View Certificate</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2023-2024</div>
+                    <div class="timeline-content">
+                        <h3>MHT-CET (Maharashtra Board)</h3>
+                        <p class="institution">Null</p>
+                        <p class="Percentilr">Percentile:87.47</p>
+                        <p class="description">Score of Entrance exam for Engineering in Maharashtra.</p>
+                        <div class="achievements">
+                            <h4>Certificate:</h4>
+                            <ul>
+                                <li><a href="./docs/Result/cetscore.jpg">View Certificate</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2024-2028</div>
+                    <div class="timeline-content">
+                        <h3>B-Tech in Mechanical Engineering</h3>
+                        <p class="institution">MITAOE ,Alandi,Pune</p>
+                        <p class="CGPA">CGPA: 8.12</p>
+                        <p class="description">Pursuing B-Tech in Mechanical Engineering.</p>
+                        <div class="achievements">
+                            <h4>Certificate:</h4>
+                            <ul>
+                                <li><a href="docs/Result/fyresult (1).pdf">View Certificate</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+                  
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Projects</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">A selection of my recent work</p>
+            </div>
+            <div class="section-content">
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-header">
+                            <div class="project-icon"><i class="fas fa-robot"></i></div>
+                            <div class="project-links">
+                                <a href="./docs/projects/DTAEIOU.pptm"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <h3>Design Thinking CropShield</h3>
+                        <p>Developed an CropShield Product which helps farmers to save crops from birds by making noise using air. It features low cost product design and effective sound emission technology.</p>
+                        <div class="project-tech">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-header">
+                            <div class="project-icon"><i class="fas fa-mobile-alt"></i></div>
+                            <div class="project-links">
+                                <a href="./docs/projects/ARWorkoutreprot.docx"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <h3>AR Workout Guide</h3>
+                        <p>Augmented reality application that provides interactive workout guidance and tracking. Built with Unity and Vuforia.</p>
+                        <div class="project-tech">
+                            <span>Unity</span>
+                            <span>Vuforia</span>
+                            <span>C#</span>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-header">
+                            <div class="project-icon"><i class="fas fa-chart-bar"></i></div>
+                            <div class="project-links">
+                                <a href="./docs/projects/minorprojectsubmisson.zip"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <h3>Mood Reflector</h3>
+                        <p>Interactive dashboard for selecting mood and reflecting it with a quote. Features Html,CSS,JavaScript with DOM Manipulation for good design.</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript with Dom Manipulation</span>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-header">
+                            <div class="project-icon"><i class="fas fa-car"></i></div>
+                            <div class="project-links">
+                                <a href="./docs/projects/collegemanagementsystem (2).zip"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <h3>College Management System</h3>
+                        <p>Web-based application for managing student information, courses, and grades. Built with React+Vite, Express.js, and MySQL.</p>
+                        <div class="project-tech">
+                            <span>React+Vite</span>
+                            <span>Express.js</span>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Certification Section-->
+     <section id="certifications" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Certifications</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Professional Certifications & Courses</p>
+            </div>
+            <div class="section-content">
+                <div class="certifications-grid">
+                    <div class="certification-card">
+                        <div class="certification-icon"><i class="fas fa-certificate"></i></div>
+                        <h3>Python Essentials-1 and Essentials-2 by CISCO</h3>
+                        <p>Completed an basic to intermediate course on Python programming and its applications by CISCO.</p>
+                        <a href="./docs/Certifications/python/" class="certification-link">View Certificate</a>
+                    </div>
+                    <div class="certification-card">
+                        <div class="certification-icon"><i class="fas fa-certificate"></i></div>
+                        <h3>Java Course by Sololearn</h3>
+                        <p>Earned certification in Java programming covering core concepts, object-oriented programming.</p>
+                        <a href="./docs/Certifications/java/" class="certification-link">View Certificate</a>
+                    </div>
+                    <div class="certification-card">
+                        <div class="certification-icon"><i class="fas fa-certificate"></i></div>
+                        <h3>MATLAB onramp </h3>
+                        <p>Completed the MATLAB Onramp course, gaining proficiency in MATLAB programming and its applications in data analysis and visualization.</p>
+                        <a href="./docs/Certifications/matlabonramp.pdf" class="certification-link">View Certificate</a>
+                    </div>
+                    <div class="certification-card">
+                        <div class="certification-icon"><i class="fas fa-certificate"></i></div>
+                        <h3>AR Bootcamp by C-DAC Pune</h3>
+                        <p>Completed a Bootcamp on Augmented Reality development by learning Unity Hub Handling.</p>
+                        <a href="./docs/Certifications/ARBootcamp.pdf" class="certification-link">View Certificate</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get In Touch</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Let's work together on something great</p>
+            </div>
+            <div class="section-content">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>(personal) magarkaushal002@gmail.com</p>
+                                <p>(college) 202401090052@mitaoe.ac.in</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+91 7498840260</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fab fa-linkedin"></i></div>
+                            <div>
+                                <h4>LinkedIn</h4>
+                                <p><a href="https://www.linkedin.com/in/kaushal-magar-1588a8318">view account</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fab fa-github"></i></div>
+                            <div>
+                                <h4>GitHub</h4>
+                                <p><a href="https://github.com/Kaushal45181917">view account</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Alandi, Pune</p>
+                            </div>
+                        </div>
+                    </div>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                            <div class="form-validation"></div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                            <div class="form-validation"></div>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="Project Collaboration" required>
+                            <div class="form-validation"></div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" placeholder="Tell me about your project or opportunity..." required></textarea>
+                            <div class="form-validation"></div>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">AC</div>
+                <p>Designed & Built with ❤️ by Kaushal Magar</p>
+                <div class="footer-social">
+                    <a href="https://github.com/Kaushal45181917"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/kaushal-magar-1588a8318"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://www.instagram.com/Kaushalmagar1011"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="portfolio.js"></script>
+</body>
+</html>
